@@ -18,19 +18,17 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 * Cadastro de produtos
 * Atualização de quantidades
-* Controle de entrada e saída
 
 ### Registro de Vendas
 
 * Criação de vendas
 * Associação de produtos
-* Cálculo automático de valores
 
 ### Gestão de Clientes
 
 * Cadastro de clientes
-* Histórico de compras
 * Informações de contato
+* Se possui debito
 
 ---
 
@@ -105,7 +103,9 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 * Melhorias de UI
 * Integração com meios de pagamento
-* Backup automático
+* Busca em banco de imagens para produtos
+* Historico de vendas
+* Relacao de produtos vendidos
 
 ---
 
