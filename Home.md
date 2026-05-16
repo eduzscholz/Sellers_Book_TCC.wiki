@@ -47,7 +47,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 1. Clone o repositório:
 
    ```
-   git clone <url-do-repositorio>
+   git clone https://github.com/eduzscholz/Sellers_Book_TCC
    ```
 2. Abra o projeto no Android Studio
 3. Aguarde a sincronização do Gradle
@@ -78,13 +78,6 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
   /utils       → Funções auxiliares
 ```
 
-### Padrões Utilizados
-
-* MVVM (Model-View-ViewModel)
-* Separação por camadas (UI, domínio, dados)
-
----
-
 ## Banco de Dados
 
 * Tipo: (ex: SQLite / Room)
@@ -108,77 +101,11 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 * Testes unitários (lógica de negócio)
 * Testes de interface (se aplicável)
 
-### Executar testes:
-
-```
-./gradlew test
-```
-
----
-
-## Contribuição
-
-### Padrões
-
-* Código limpo e organizado
-* Nomes descritivos
-* Comentários quando necessário
-
-### Fluxo
-
-1. Crie uma branch:
-
-   ```
-   git checkout -b minha-feature
-   ```
-2. Faça commits claros
-3. Abra um Pull Request
-
----
-
-## Build e Geração do APK
-
-### Gerar APK:
-
-1. No Android Studio:
-
-   * Build → Build APK(s)
-
-### Versão de release:
-
-* Configurar assinatura (keystore)
-* Gerar APK/Bundle assinado
-
----
-
-## Problemas Conhecidos
-
-* (Exemplo) Lentidão ao carregar grandes volumes de dados
-* (Exemplo) Falha ao salvar sem conexão (se aplicável)
-
----
-
-## FAQ
-
-**O app funciona offline?**
-Sim (ajuste conforme seu projeto).
-
-**Os dados são salvos localmente?**
-Sim, utilizando banco interno do dispositivo.
-
----
-
 ## Melhorias Futuras
 
-* Sincronização com nuvem
-* Relatórios avançados
+* Melhorias de UI
 * Integração com meios de pagamento
 * Backup automático
 
 ---
 
-## Licença
-
-Este projeto está sob a licença (definir: MIT, GPL, etc.).
-
----
