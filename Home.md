@@ -1,6 +1,6 @@
-# 📚 Wiki do Projeto – App Android para Vendedores Autônomos
+# Wiki do Projeto – App Android para Vendedores Autônomos
 
-## 🧭 Visão Geral
+## Visão Geral
 
 Este projeto consiste em um aplicativo Android desenvolvido para vendedores autônomos, com o objetivo de facilitar o gerenciamento de:
 
@@ -12,21 +12,21 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 🎯 Funcionalidades Principais
+## Funcionalidades Principais
 
-### 📦 Gestão de Estoque
+### Gestão de Estoque
 
 * Cadastro de produtos
 * Atualização de quantidades
 * Controle de entrada e saída
 
-### 💰 Registro de Vendas
+### Registro de Vendas
 
 * Criação de vendas
 * Associação de produtos
 * Cálculo automático de valores
 
-### 👥 Gestão de Clientes
+### Gestão de Clientes
 
 * Cadastro de clientes
 * Histórico de compras
@@ -34,7 +34,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## ⚙️ Instalação e Configuração
+## Instalação e Configuração
 
 ### Pré-requisitos
 
@@ -55,7 +55,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 🚀 Como Usar
+## Como Usar
 
 ### Fluxo básico:
 
@@ -66,7 +66,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 🧱 Arquitetura do Projeto
+## Arquitetura do Projeto
 
 ### Estrutura de Pastas (exemplo)
 
@@ -85,7 +85,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 🗄️ Banco de Dados
+## Banco de Dados
 
 * Tipo: (ex: SQLite / Room)
 * Entidades principais:
@@ -101,7 +101,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 🧪 Testes
+## Testes
 
 ### Tipos de teste
 
@@ -116,7 +116,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 🤝 Contribuição
+## Contribuição
 
 ### Padrões
 
@@ -136,7 +136,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## 📦 Build e Geração do APK
+## Build e Geração do APK
 
 ### Gerar APK:
 
@@ -151,14 +151,14 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ---
 
-## ⚠️ Problemas Conhecidos
+## Problemas Conhecidos
 
 * (Exemplo) Lentidão ao carregar grandes volumes de dados
 * (Exemplo) Falha ao salvar sem conexão (se aplicável)
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 **O app funciona offline?**
 Sim (ajuste conforme seu projeto).
@@ -168,7 +168,7 @@ Sim, utilizando banco interno do dispositivo.
 
 ---
 
-## 🔮 Melhorias Futuras
+## Melhorias Futuras
 
 * Sincronização com nuvem
 * Relatórios avançados
@@ -177,7 +177,7 @@ Sim, utilizando banco interno do dispositivo.
 
 ---
 
-## 📄 Licença
+## Licença
 
 Este projeto está sob a licença (definir: MIT, GPL, etc.).
 
