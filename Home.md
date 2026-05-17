@@ -84,7 +84,13 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 ```
 ## Classes
 
-O aplicativo possui três classes principais, Clientes, Vendas e Produtos. Cada classe principal possui suas classes auxiliares para trabalhar com a interface do android studio (fragment e adapter), e uma classe para trabalhar com o banco de dados SQLite (DAO). O aplicativo tambem possui a classe inicio que trabalha com a interface inicial do aplicativo, que leva para as outras telas das classes principais.
+O aplicativo possui três classes principais, Clientes, Vendas e Produtos. Cada classe principal possui suas classes auxiliares sendo elas:
+
+* Fragment (Trabalha com a UI do Android)
+* Adapter (Adapta a classe para trabalhar com as listas na UI do Android)
+* DAO (Conexão e funções relacionadas ao Banco de dados SQLite)
+
+O aplicativo também possui a classe inicio que trabalha com a interface inicial do aplicativo, que leva para as outras telas das classes principais.
 
 ## Banco de Dados
 
