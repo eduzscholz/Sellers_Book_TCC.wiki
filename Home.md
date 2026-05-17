@@ -111,8 +111,10 @@ O aplicativo também possui a classe inicio que trabalha com a interface inicial
 ## Testes
 
 ### Tipos de teste
-
-* Testes unitários
+#### Testes unitários
+  Testes unitários para testar interações com o banco de dados e funções especificas das classes principais.
+#### Testes funcionais
+  Teste funcionais para testar interface de usuário e funções principais do projeto como adição e remoção de cadastros ou produtos.
 
 ## Melhorias Futuras
 
