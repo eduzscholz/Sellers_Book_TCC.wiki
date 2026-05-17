@@ -82,7 +82,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
          ├── vendas                  # Códigos da classe vendas
          └── produtos                # Códigos da classe produtos
 ```
-##Classes
+## Classes
 
 O aplicativo possui três classes principais, Clientes, Vendas e Produtos. Cada classe principal possui suas classes auxiliares para trabalhar com a interface do android studio (fragment e adapter), e uma classe para trabalhar com o banco de dados SQLite (DAO). O aplicativo tambem possui a classe inicio que trabalha com a interface inicial do aplicativo, que leva para as outras telas das classes principais.
 
