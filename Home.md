@@ -30,7 +30,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 * Cadastro de clientes
 * Informações de contato
-* Se possui debito
+* Valor devido
 
 ---
 
