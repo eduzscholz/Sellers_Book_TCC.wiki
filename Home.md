@@ -66,19 +66,24 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ## Arquitetura do Projeto
 
-### Estrutura de Pastas (exemplo)
+### Estrutura de Pastas
 
-```
-/app
-  /data        → Banco de dados e repositórios
-  /ui          → Telas e componentes visuais
-  /domain      → Regras de negócio
-  /utils       → Funções auxiliares
+
+```plaintext
+/Sellers_Book_TCC
+ ├── Docs                            # Documentos Relacionados ao trabalho
+ └── TCC/app/src/main/               # Arquivos do aplicativo desenvolvido
+     ├── res                         # Recursos Visuais, telas e drawables
+     └── java/com/example/tcc/       # Classes e Códigos desenvolvidos para o projeto
+         ├── clientes                # Códigos da classe cliente
+         ├── inicio                  # Códigos da tela de inicio
+         ├── vendas                  # Códigos da classe vendas
+         └── produtos                # Códigos da classe produtos
 ```
 
 ## Banco de Dados
 
-* Tipo: (ex: SQLite / Room)
+* Tipo: SQLite
 * Entidades principais:
 
   * Produto
@@ -88,7 +93,7 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 ### Relacionamentos:
 
 * Uma venda pode conter vários produtos
-* Um cliente pode ter várias vendas
+* Não existe uma ligação real entre cliente e vendas para evitar exclusão mutua, mas a ligação artificial é: um cliente pode ter várias vendas
 
 ---
 
@@ -96,16 +101,15 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 ### Tipos de teste
 
-* Testes unitários (lógica de negócio)
-* Testes de interface (se aplicável)
+* Testes unitários
 
 ## Melhorias Futuras
 
 * Melhorias de UI
 * Integração com meios de pagamento
 * Busca em banco de imagens para produtos
-* Historico de vendas
-* Relacao de produtos vendidos
+* Histórico de vendas
+* Relação de produtos vendidos
 
 ---
 
