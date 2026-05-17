@@ -1,4 +1,4 @@
-# Wiki do Projeto – App Android para Vendedores Autônomos
+# Wiki do Projeto – Seller`s Book
 
 ## Visão Geral
 
