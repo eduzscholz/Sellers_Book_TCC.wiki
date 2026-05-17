@@ -18,11 +18,13 @@ A proposta é centralizar todas as informações essenciais do negócio em um ú
 
 * Cadastro de produtos
 * Atualização de quantidades
+* Controle de estoque
 
 ### Registro de Vendas
 
 * Criação de vendas
 * Associação de produtos
+* Valor da venda e produtos vendidos
 
 ### Gestão de Clientes
 
