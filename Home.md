@@ -112,9 +112,63 @@ O aplicativo também possui a classe inicio que trabalha com a interface inicial
 
 ### Tipos de teste
 #### Testes unitários
-  Testes unitários para testar interações com o banco de dados e funções especificas das classes principais.
+
+Os testes unitários concentraram-se principalmente nas classes responsáveis pela lógica de negócio e pela persistência de dados em SQLite (DAO), validando operações individuais sem depender da interface gráfica.
+
+##### Produtos
+* Verificação do cadastro de novos produtos no banco de dados.
+* Atualização correta das informações de um produto existente.
+* Alteração da quantidade em estoque após modificações.
+* Exclusão de produtos cadastrados.
+* Recuperação dos registros armazenados para exibição em listas.
+##### Clientes
+* Inserção de novos clientes.
+* Atualização de informações cadastrais.
+* Exclusão de clientes.
+* Consulta dos dados armazenados no banco de dados.
+##### Vendas
+* Criação de uma nova venda contendo um ou mais produtos.
+* Cálculo e armazenamento do valor total da venda.
+* Recuperação do histórico de vendas.
+* Remoção de registros de vendas quando solicitado.
 #### Testes funcionais
-  Teste funcionais para testar interface de usuário e funções principais do projeto como adição e remoção de cadastros ou produtos.
+
+Os testes funcionais avaliaram o comportamento do aplicativo pela perspectiva do usuário final, verificando a integração entre interface e banco de dados.
+
+#### Fluxo de Cadastro
+
+Foram testados:
+
+* Cadastro de produtos.
+* Cadastro de clientes.
+* Criação de vendas utilizando informações previamente cadastradas.
+* Navegação entre as telas principais do sistema.
+
+#### Fluxo de Estoque
+
+Foi verificado que:
+
+* Produtos adicionados aparecem corretamente nas listas.
+* Alterações de quantidade são refletidas imediatamente.
+* Produtos removidos deixam de ser exibidos.
+* As informações permanecem consistentes após reiniciar o aplicativo.
+
+#### Fluxo de Vendas
+
+Os testes confirmaram que:
+
+* É possível selecionar múltiplos produtos para compor uma venda.
+* O valor total é calculado corretamente.
+* A venda é registrada com sucesso no banco de dados.
+* Os dados podem ser consultados posteriormente.
+
+#### Fluxo de Clientes
+
+Foi validado que:
+
+* Clientes podem ser cadastrados, editados e removidos.
+* As informações de contato e valores devidos são armazenados corretamente.
+* As alterações realizadas são refletidas imediatamente na interface.
 
 ## Melhorias Futuras
 
